@@ -2,7 +2,7 @@
 
 
 <article>
-    <h1>{{ .Title }}</h1>
+    <h1>{{ .Title }}{{ with .Params.project }}<br><span class="project">{{ . }}</span>{{ end }}</h1>
         {{ if .Params.image  }}
             <figure>
             <img src="{{ .Params.image }}">
